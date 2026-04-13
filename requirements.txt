@@ -1,0 +1,13 @@
+# Simple IDS Dependencies
+# Core functionality uses only Python standard library!
+# re, json, time, datetime, collections, sys, os, subprocess, argparse are all built-in
+
+# For PCAP analysis (optional - requires tshark):
+# tshark is part of wireshark: sudo apt install wireshark
+
+# For colored output (optional):
+# colorama>=0.4.6
+
+# For advanced PCAP parsing (alternative to tshark):
+# scapy>=2.5.0
+# pyshark>=0.6
